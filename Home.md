@@ -1,3 +1,16 @@
-Welcome to the TEVM wiki!
+# Welcome to the TEVM wiki! #
 
-Entendendo a Umbanda.
+### Entendendo a Umbanda. ###
+
+> Teste
+
+* 1
+* 2
+
+***
+
+***
+
+***
+* * * 
+1. 1. 1. 

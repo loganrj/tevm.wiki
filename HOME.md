@@ -1,8 +1,11 @@
-# Welcome to the TEVM wiki! #
+## HOME ##
+Editado por TEVM
 ...
+![TEVM](http://tevm.org/img/logos/logo_tevm.png)
+
 ### Entendendo a Umbanda. ###
 
-![TEVM](http://tevm.org/img/logos/logo_tevm.png)
+
 
 > Teste
 

@@ -2,7 +2,7 @@
 ...
 ### Entendendo a Umbanda. ###
 
-[TEVM](http://tevm.org/img/logos/logo_tevm.png)
+![TEVM](http://tevm.org/img/logos/logo_tevm.png)
 
 > Teste
 

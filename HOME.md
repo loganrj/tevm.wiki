@@ -1,10 +1,10 @@
-## HOME ##
-Editado por TEVM
-...
 ![TEVM](http://tevm.org/img/logos/logo_tevm.png)
-
-### Entendendo a Umbanda. ###
-
+...
+*1. O que é TEVM?
+*2. O que a TEVM pratica?
+*3. Doutrina
+*4. Orixás
+...
 
 
 > Teste
